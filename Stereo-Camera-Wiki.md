@@ -1,4 +1,4 @@
-# Wiki Documentation for the minions Stereo-Camera project
+# Documentation for the minions Stereo-Camera project
 
 ## Project Summary
 
