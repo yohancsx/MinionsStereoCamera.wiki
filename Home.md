@@ -1,1 +1,1 @@
-Welcome to the MinionsStereoCamera wiki!
+ MinionsStereoCamera wiki.
