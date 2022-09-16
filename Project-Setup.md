@@ -5,11 +5,11 @@ To provide novel measurements of particle sinking rates, marine snow fluxes and 
 ## BOM
 | Item | Number Needed | Purpose | Cost (each) | Link | 
 | :---         |     :---:      |     :---:      |    :---:      |          ---: |
-| Ras Pi Zero   | 2     | Main camera control boards    | $10 (?)     | LINK    |
-| Cree LED Red   | 2      | Lights      | $4      | LINK    |
-| Carclo spot lens medium   | 2       | Light lens      | $1     | LINK    |
-| IMX477 raspi camera   | 2      | Camera      | $74    | LINK    |
-| Cree LED driver  | 2       | LED driver      | $12    | LINK    |
+| Ras Pi Zero   | 2     | Main camera control boards    | $10 (?)     | [LINK](https://www.raspberrypi.com/products/raspberry-pi-zero/)    |
+| Cree LED Red   | 2      | Lights      | $4      | [LINK](https://www.ledsupply.com/leds/cree-xlamp-xpe-high-power-led-star) |
+| Carclo spot lens medium   | 2       | Light lens      | $1  | [LINK](https://www.ledsupply.com/led-optics/10417-carclo-lens-medium-spot-led-optic) |
+| IMX477 raspi camera| 2| Camera | $74|[LINK](https://www.arducam.com/product/arducam-12mp-imx477-mini-high-quality-camera-module-for-raspberry-pi/) |
+| Cree LED driver  | 2 | LED driver | $12 | LINK    |
 | Arducam CSI to HDMI module  | 4       | Convert between HDMI and CSI     | $14    | LINK    |
 | Arducam 15 pin to 22 pin cable   | 4      | Convert between camera and CSI adapter     | $5     | LINK    |
 | M2 screws 20mm  | --       | --     | --    | --   |
