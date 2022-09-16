@@ -1,3 +1,3 @@
-## **Project Setup**
-## **Assembly and 3D Printing**
+## **[Project Setup](https://github.com/yohancsx/MinionsStereoCamera/wiki/Project-Setup)**
+## ****
 ## **Code**
