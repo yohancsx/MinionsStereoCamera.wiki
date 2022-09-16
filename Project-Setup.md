@@ -1,5 +1,3 @@
-# Initial Setup
-
 ## Project Summary
 
 ## BOM
