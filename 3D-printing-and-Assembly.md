@@ -1,8 +1,24 @@
 ## 3d Printing Instructions
+Below are the 3D printing instructions for all the 3D printed parts in the project, divided by material type. The print material used for the FDM prints is PLA (brand varies), the print material for resin is Black V4 (formlabs), but a stronger resin such as tough 2000 could be used as well. It is recommended to use a high quality 3D printer as supports can sometimes be difficult to remove.
 
 ### FDM
 
+
 ### Resin
+List of resin parts (can be found [here](https://github.com/yohancsx/MinionsStereoCamera/tree/main/CAD/Print%20Files)):
+* Camera Base.mf
+* Front Housing Camera.3mf
+* HDMI Top.3mf
+* Front Housing.3mf (this is for the light housing)
+* Rear Light Housing.3mf
+
+Print Orientations for camera components:
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/print_orientation_camera.PNG)
+
+Print Orientations for Light Components: 
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/print_orientation_light.PNG)
+
+Additionally notes for the resin prints: it is important to remove the supports promptly (before drying or post-print curing) so that the resin is not chipped or damaged while removing supports. It is also very important to remove all excess resin (using a stiff brush or pick) before drying so that excess resin does not interfere with the tight tolerances on the o-ring and retaining ring seal. Also, for larger components (such as the camera housing base), drying slowly is best to avoid print warping. Printing with the smallest layer level is also recommended to help with the tight tolerances.
 
 
 
