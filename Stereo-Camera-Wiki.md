@@ -1,4 +1,4 @@
-# Documentation for the minions Stereo-Camera project
+# Initial Setup
 
 ## Project Summary
 
@@ -33,11 +33,6 @@
 | Metal Retaining ring (Part no )  | 4       | Sealing      | git status     | git status    |
 | IMX477 Lens  | 2      | Camera lens      | git status     | git status    |
 
-## Assembly Instructions
+## Engineering Component Notes/Prep
 
-## Engineering Component notes
-
-## Project Discussion
-
-#Final Thoughts
 
