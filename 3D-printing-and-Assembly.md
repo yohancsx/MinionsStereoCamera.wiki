@@ -13,6 +13,23 @@ List of FDM parts (can be found [here](https://github.com/yohancsx/MinionsStereo
 * Full Light Mount.3mf
 * Mount M3 Light.3mf
 
+Print Orientations for M3 Mounts:
+
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/print_orientation_M3_mounts.PNG)
+
+Print Orientation for Housing Mount:
+
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/print_orientation_housing_mount.PNG)
+
+Print Orientation for Inner Mounts:
+
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/print_orientation_housings.PNG)
+
+Print Orientation for Camera and Light Mounts:
+
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/print_orientation_mounts.PNG)
+
+
 ### Resin
 List of resin parts (can be found [here](https://github.com/yohancsx/MinionsStereoCamera/tree/main/CAD/Print%20Files)):
 * Camera Base.mf
