@@ -27,10 +27,10 @@ To provide novel measurements of particle sinking rates, marine snow fluxes and 
 | Bluerobotics 2 inch locking cap 4 holes  | 1  | Housing top | $34 | [LINK](https://bluerobotics.com/product-category/watertight-enclosures/) |
 | Bluerobotics WLP-M10-8.5 mm penetrator  | ~4  | Penetrators | $50 | [LINK](https://bluerobotics.com/product-category/watertight-enclosures/) |
 | 3ft HDMI cable  | 2  | Camera Connectors | $10 (?)     | [LINK](https://a.co/d/26DMSbZ) |
-| Buna O-ring (Part no 9262K617)  | 4     | Sealing     | $2     | [LINK]( |
-| Borosilicate glass disc (Part no )  | 4       | Viewports      | $10    | LINK |
-| Metal Retaining ring (Part no )  | 4       | Sealing      | $2     | LINK |
-| IMX477 Lens  | 2 | Camera lens| $80| [LINK}(https://www.edmundoptics.com/p/f8-6mm-focal-length-green-series-m12-mu-videotrade-imaging-lens/27049/) |
+| Buna O-ring (Part no 9262K617)  | 4     | Sealing     | $2     | [LINK](https://www.mcmaster.com/catalog/128/3872) |
+| Borosilicate glass disc (Part no 8477K21)  | 4       | Viewports      | $10    | [LINK](https://www.mcmaster.com/catalog/128/4035) |
+| Metal Retaining ring (Part no 98455A717)  | 4       | Sealing      | $2     | [LINK](https://www.mcmaster.com/catalog/128/3619) |
+| IMX477 Lens  | 2 | Camera lens| $80| [LINK](https://www.edmundoptics.com/p/f8-6mm-focal-length-green-series-m12-mu-videotrade-imaging-lens/27049/) |
 
 Total Cost (for a stereo-camera system): less than $500 (probably??)
 
