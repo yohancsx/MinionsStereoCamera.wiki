@@ -2,7 +2,16 @@
 Below are the 3D printing instructions for all the 3D printed parts in the project, divided by material type. The print material used for the FDM prints is PLA (brand varies), the print material for resin is Black V4 (formlabs), but a stronger resin such as tough 2000 could be used as well. It is recommended to use a high quality 3D printer as supports can sometimes be difficult to remove.
 
 ### FDM
-
+List of FDM parts (can be found [here](https://github.com/yohancsx/MinionsStereoCamera/tree/main/CAD/Print%20Files)
+* Full Camera Mount.3mf
+* HDMI Spacer.3mf
+* M3 Mount Piece Camera.3mf
+* Bottom Battery Holder.3mf
+* CSI Holder.3mf
+* Full Housing Mounting.3mf
+* Carclo Spacer.3mf
+* Full Light Mount.3mf
+* Mount M3 Light.3mf
 
 ### Resin
 List of resin parts (can be found [here](https://github.com/yohancsx/MinionsStereoCamera/tree/main/CAD/Print%20Files)):
