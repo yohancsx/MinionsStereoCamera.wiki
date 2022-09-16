@@ -1,5 +1,7 @@
 ## Project Summary
 
+To provide novel measurements of particle sinking rates, marine snow fluxes and particle densities, the minion stereo-camera system is proposed. The stereo camera system consists of two raspberry-pi cameras, lights and raspberry-pi zero control boards which are mounted in pressure housings on the outside of the minion float system. The system will be capable of taking stereo images of marine particle fields for the purpose of stereo-measurement. Stereo-measurements of these particle fields will allow for the determination of particle sizes and densities. Because the system is mounted on an isopychnal float, the camera system will also be able to take videos (at low frame rates) to determine the sinking rates of the particles. The current system design is a prototype of the camera and light system, with a focus on creating a housing system to keep the hardware working up to 500m. 
+
 ## BOM
 | Item | Number Needed | Purpose | Cost (each) | Link | 
 | :---         |     :---:      |     :---:      |    :---:      |          ---: |
