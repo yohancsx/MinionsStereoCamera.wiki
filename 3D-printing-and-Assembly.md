@@ -56,21 +56,33 @@ Additionally notes for the resin prints: it is important to remove the supports 
 ## Assembly of housings
 
 ### Lens Mounting
+Due to the way that the camera and lens are manufactures, in order for the lens to focus properly on the camera sensor, the spacer, or lens mount between the camera PCB with the sensor and the lens needs to be changed. To do this, unscrew the two screws holding the camera lens mount onto the PCB. Carefully place the 3D printed spacer on the PCB and screw it in so that it remains in place. Then, use the additional camera mount (Arducam M12 Mount 6mm height, the smallest lens mount) and install it on top of the camera lens spacer. Make sure that the lens spacer and lens mount are tightened tightly to the camera PCB to prevent resin leakage during the filling step.
 
 ### Viewport Assembly
+Viewport assembly is fairly straightforward, it is recommended to assemble the viewport before resin filling, in case the front of the housing is damaged and needs to be replaced. First place the O-ring inside the groove, making sure the groove is clean. Then slide in the glass disc vertically, making sure it compresses the O-ring. Finally, use a set of needle nose pliers or other tool to compress the retaining ring and slide it into the retaining ring slot. Here it helps to have a tool (such as the rear end of a screwdriver) to press the glass disc onto the O-ring and leave room for the retaining ring to slide into the slot. To remove the retaining ring, perform the same process in reverse. Note that compression of the retaining ring does store a lot of energy, and it can fly off dangerously if the pliers lose their grip.
 
 ### Wiring
 
 #### Camera
 The camera (part inside the housing), should be assembled as shown below. Using a short CSI cable allows the cable to loop around the CSI to HDMI adapter and around the rear of the camera. Folding the CSI cable (gently) allows it to fit nicely inside the housing and helps keep the camera stable during resin filling.
 
-![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/PXL_20220526_020410349.jpg) | width=100)
+Top View:
+
+<img src="https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/PXL_20220526_020410349.jpg" width="500">
 
 
-![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/PXL_20220526_020418973.jpg) | width=100)
+Side View:
 
+<img src="https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/PXL_20220526_020418973.jpg " width="500">
+
+Once the camera is assembled as shown above, place the camera inside its housing (the base) and you can easily plug in the HDMI cable through the lower rectangular slot in the base of the housing., this completes the housing side of the camera wiring.
 
 #### Lights
+For the light wiring, first assemble the light and the light lens. To do this, a small amount of superglue can be used to simply glue the lens to the light PCB board. Then, the PCB can be wired by soldering wires to the (+) and (-) pads on the light PCB board. These wires can be terminated with female header pins for easier testing and connection to the light driver. Choice of wire does not especially matter. 
+Once the lights are wired, they can be plugged into the light driver as shown below. 
+
+
+The light driver should be connected to the proto-board as shown in the wiring diagram.
 
 #### Housing
 
