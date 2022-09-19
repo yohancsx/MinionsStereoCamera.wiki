@@ -1,3 +1,6 @@
+## CAD file instructions
+The CAD files are located in [this](https://github.com/yohancsx/MinionsStereoCamera/tree/main/CAD/Fusion360%20CAD) folder. The final assembly file contains the entire assembly, whereas the sub files such as the camera and housing mounts contain the other relevant CAD sub files.
+
 ## 3d Printing Instructions
 Below are the 3D printing instructions for all the 3D printed parts in the project, divided by material type. The print material used for the FDM prints is PLA (brand varies), the print material for resin is Black V4 (formlabs), but a stronger resin such as tough 2000 could be used as well. It is recommended to use a high quality 3D printer as supports can sometimes be difficult to remove.
 
