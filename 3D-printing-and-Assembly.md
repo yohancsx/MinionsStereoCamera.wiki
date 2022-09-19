@@ -64,10 +64,10 @@ Additionally notes for the resin prints: it is important to remove the supports 
 #### Camera
 The camera (part inside the housing), should be assembled as shown below. Using a short CSI cable allows the cable to loop around the CSI to HDMI adapter and around the rear of the camera. Folding the CSI cable (gently) allows it to fit nicely inside the housing and helps keep the camera stable during resin filling.
 
-![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/PXL_20220526_020410349.jpg)
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/PXL_20220526_020410349.jpg) | width=100)
 
 
-![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/PXL_20220526_020418973.jpg)
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/PXL_20220526_020418973.jpg) | width=100)
 
 
 #### Lights
