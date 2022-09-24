@@ -1,9 +1,5 @@
 # Raspberry Pi Zero Code
-
-## Timing
-
-## Image Capture
-
-## Light Triggering
-
-## Synchronization 
+The code written (in this repository) should be very self explanatory (and well commented).
+It basically sets an output pin to high, waits for an input pin to be set high, then captures image streams to the SD card.
+Videos should be able to be synchronized in post processing by viewing when the light system has turned on.
+The only caveat is having the raspberry pi systems immediately run the code upon startup. To set this up, a guide can be found here.
