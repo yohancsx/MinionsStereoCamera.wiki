@@ -36,4 +36,4 @@ Total Cost (for a stereo-camera system): less than $500 (probably??)
 
 ## Engineering Component Notes/Prep
 
-
+Most of the hardware items can be purchased from McMaster except for the bluerobotics housing components. These can be purchased from their website, bust make sure to order the correct diameter penetrators. The bluerobotics components come with tools such as O ring picks to install them, but the other components do require tools to be assembled. The most important tool is a set of pliers to squeeze the retaining ring with when it is placed inside the housing. Additional tools would be the basic tools required for resin filling (cups, paper towels, gloves) and the basic tools required for screwing and unscrewing things and a soldering iron for the electronics. Finally, a good FDM and resin printer are both needed for the printing of the components. 
