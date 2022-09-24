@@ -81,6 +81,8 @@ Side View:
 
 Once the camera is assembled as shown above, place the camera inside its housing (the base) and you can easily plug in the HDMI cable through the lower rectangular slot in the base of the housing., this completes the housing side of the camera wiring.
 
+For the HDMI cable wiring, the idea is that the HDMI cable coming out of the camera housing needs to be routed out of the camera housing and into the bluerobotics housing. This is not possible due to the size of the HDMI terminator, so the idea is to cut the HDMI cable, pass it through the penetrator, and then reconnect it back together. You can use any HDMI cable, but make sure to remove the outside rubber casing on a large section to expose the wires, and then cut them at different lengths so that the solder joints overlap. After this, you can pass the cable through the penetrator. Then (starting with the smallest wires) you can re-solder the wires together, making sure to use electrical tape  when finished to wrap the bundle together. This will look pretty messy, but it works quite well. See the figure below.  
+
 #### Lights
 For the light wiring, first assemble the light and the light lens. To do this, a small amount of superglue can be used to simply glue the lens to the light PCB board. Then, the PCB can be wired by soldering wires to the (+) and (-) pads on the light PCB board. These wires can be terminated with female header pins for easier testing and connection to the light driver. Choice of wire does not especially matter. 
 Once the lights are wired, they can be plugged into the light driver as shown. 
