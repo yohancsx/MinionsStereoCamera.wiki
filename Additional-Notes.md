@@ -39,11 +39,6 @@ https://www.largeformatphotography.info/articles/DoFinDepth.pdf (depth of field 
 
 https://github.com/gidobot/UWOpticalSystemsDesignTools (interesting tool)
 
-Kartierung mit Bildern (geomar.de) (light transport)
-
-A Three Parameter Underwater Image Formation Model (stanford.edu) (underwater image formation)
-
-SmithBaker_AppOpt_1981.pdf (ucsd.edu) (absorbtion scattering coefficients)
 
 http://www.dfisica.ubi.pt/~hgil/Fotometria/HandBook/ch07.html 
 
@@ -52,8 +47,6 @@ https://aslopubs.onlinelibrary.wiley.com/doi/epdf/10.4319/lo.2003.48.2.0843
 https://depts.washington.edu/mictech/optics/me557/Radiometry.pdf
 
 http://hyperphysics.phy-astr.gsu.edu/hbase/vision/efficacy.html 
-
-A Three Parameter Underwater Image Formation Model (stanford.edu) 
 
 https://www.nature.com/articles/s41598-020-60424-5 (marine snow sinking Omand)
 
@@ -65,9 +58,7 @@ https://www.nature.com/articles/s41598-020-60424-5 (omand particle fluxes)
 
 https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.4319/lo.2009.54.6.1951 (particle sizes phytoplankton)
 
-https://www.sciencedirect.com/science/article/pii/S0967063704000433?
-
-casa_token=PJuyPGosPNoAAAAA:pEMYIvsZc4hLDmPMCNxk_qiP20oRAGzW7xc38IDf3eAgaGChSvlm7Xah5I1RIVD_4lZ156ZiOQ (particle size dist and fluxes)
+https://www.sciencedirect.com/science/article/pii/S0967063704000433casa_token=PJuyPGosPNoAAAAA:pEMYIvsZc4hLDmPMCNxk_qiP20oRAGzW7xc38IDf3eAgaGChSvlm7Xah5I1RIVD_4lZ156ZiOQ (particle size dist and fluxes)
 
 https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2017GB005710 (size ballast temp vs flux)
 
