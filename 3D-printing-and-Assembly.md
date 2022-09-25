@@ -65,8 +65,6 @@ Viewport assembly is fairly straightforward, it is recommended to assemble the v
 
 ![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/housingDiagram.PNG)
 
-### Wiring
-
 #### Camera
 The camera (part inside the housing), should be assembled as shown below. Using a short CSI cable allows the cable to loop around the CSI to HDMI adapter and around the rear of the camera. Folding the CSI cable (gently) allows it to fit nicely inside the housing and helps keep the camera stable during resin filling.
 
