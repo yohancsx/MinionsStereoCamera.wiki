@@ -107,3 +107,12 @@ To resin fill the housings, first mix at least one cup of resin for each housing
 Note that the resin filled housings should be clamped while they dry to ensure proper filling.
 
 ## Wiring Diagrams
+
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/leaderSchematic.PNG)
+
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/followerSchematic.PNG)
+
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/powerSetup1.PNG)
+
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/powerSetup2.PNG)
+
