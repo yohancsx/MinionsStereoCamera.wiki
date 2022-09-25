@@ -4,6 +4,8 @@ You will likely need at least matlab version 2019 to run the code, as well as th
 Furthermore, additional information on how the calculations were made are available in the PowerPoints, 
 but some relevant/important info is linked below:
 
+## Relevant Papers and websites
+
 Stereocamera masters thesis: https://drive.google.com/file/d/1ih66JPZz-Byb4DNsbhSPkte7AmREVm2i/view?usp=sharing 
 
 Short project one page intro: https://drive.google.com/file/d/1qHxlBKr5Z2ucKBis2xerKk-szFOdcHKg/view?usp=sharing 
