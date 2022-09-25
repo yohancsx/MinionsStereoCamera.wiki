@@ -104,7 +104,9 @@ The light driver should be connected to the proto-board as shown in the wiring d
 ## Resin Filling
 To resin fill the housings, first mix at least one cup of resin for each housing, this will ensure that you have enough resin even accounting for spillage. Mix the two part resin and put the resin cup under a vacuum chamber for a short period of time (a few minutes) to allow the bubbles to out-gas. A thinner/less viscous resin will improve this step and lead to less bubbles. Remove the resin from the vacuum chamber and carefully pour it into the housings. the camera housing should be filled up until the bottom of the lens mount. The light housing should be filled until the base of the light PCB. This is more difficult, as the light PCB is very thin and not always level with the base of the housing. It helps to fill the resin slowly, by filling a small amount at a time, shaking the housing slightly to let the resin settle, then filling a bit more resin. It also helps to use a brush or toothpick to coat the mating surface of the housing with resin (the place where the top of the housing bonds to the bottom) to allow the housing to bond together better (you can also use a bit of superglue on parts to hold them in place while the resin fills. After the housings are filled, press the top of the housing onto the bottom and wipe off the excess resin. Images of the resin filling are below.
 
-https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/lightFilling.PNG
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/lightFilling.PNG)
+
+![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/cameraFilling.PNG)
 
 Note that the resin filled housings should be clamped while they dry to ensure proper filling.
 
