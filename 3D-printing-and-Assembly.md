@@ -97,9 +97,10 @@ Image of the light plugged into the driver with short wires
 ![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/lightWiring.PNG)
 
 
-The light driver should be connected to the proto-board as shown in the wiring diagram.
+The light driver should be connected as shown in the wiring diagram.
 
 #### Housing
+Below are the images of the housing 3d printed mounts, both inside and outside the blue robotics housing. The best way to mount parts in the housing is to firs connect all of the CSI cables, then slide the CSI to HDMI adapters into place. Then the raspberry pi boards (with bent headers attached) can be placed on the mount (they should slide onto the pegs). The CSI cables can then be folded and taped to the bottom of the housing  to keep them out of the way. The batteries can then be attached and wired through, and the all the other wires can be routed. The entire assembly can then be taped together (taping the wires down to avoid snagging) and slid into the housing after being turned on. Finally, the HDMI cables can be plugged in and everything can be screwed in to place including the top of the housing and the penetrators. The most difficult part of the process is keeping the batteries in place and routing all the wiring in such a way that it does not cause snags (this could use some improvement).
 
 ![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/electronicsAssembly.PNG)
 
@@ -115,12 +116,22 @@ To resin fill the housings, first mix at least one cup of resin for each housing
 Note that the resin filled housings should be clamped while they dry to ensure proper filling.
 
 ## Wiring Diagrams
+The wiring diagrams are mostly self-explanatory. The leader schematic is for the leader camera, and the follower for the follower (based on the code).
+The main power board is the power-boost board from adafruit, which handles charging and conversion of the 3.7V to 5V. This can be regulated by either a microcontroller which switches the power on and off intermittently to the raspberry pi and lights (using a FET), or by using the timer board (the better solution), this is shown by the two schematics below. In this case, the power lines are indicated with the red plus, and the ground by the black minus signs. All the wiring can be done with male and female header pins and ~20 awg wire, but the power and ground connections are easiest to make using the proto board connections. Finally, the leader and follower boards can both be connected to the DONE pin (on either the timer or the microcontroller), but only one is needed for the system to work (this is described in the code section). 
+
+The leader schematic
 
 ![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/leaderSchematic.PNG)
 
+The follower schematic
+
 ![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/followerSchematic.PNG)
 
+The first power setup
+
 ![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/powerSetup1.PNG)
+
+The second power setup
 
 ![](https://github.com/yohancsx/MinionsStereoCamera/blob/main/Images/powerSetup2.PNG)
 
